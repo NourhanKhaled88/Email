@@ -1,0 +1,8 @@
+E:\FullSstack Projects\Email\Email\bin\Debug\Email.exe.config
+E:\FullSstack Projects\Email\Email\bin\Debug\Email.exe
+E:\FullSstack Projects\Email\Email\bin\Debug\Email.pdb
+E:\FullSstack Projects\Email\Email\obj\Debug\Email.csproj.AssemblyReference.cache
+E:\FullSstack Projects\Email\Email\obj\Debug\Email.csproj.CoreCompileInputs.cache
+E:\FullSstack Projects\Email\Email\obj\Debug\Email.exe
+E:\FullSstack Projects\Email\Email\obj\Debug\Email.pdb
+E:\FullSstack Projects\Email\Email\obj\Debug\Email.exe.config
